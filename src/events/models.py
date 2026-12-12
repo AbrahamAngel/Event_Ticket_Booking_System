@@ -1,3 +1,27 @@
 from django.db import models
 
-# Create your models here.
+class Event(models.Model):
+    """Represents a bookable event."""
+
+    CATEGORY_CHOICES = [
+        ('concert', 'Concert'),
+        ('conference', 'Conference'),
+        ('sports', 'Sports'),
+        ('theatre', 'Theatre'),
+    ]
+
+    event_code = models.CharField(max_length=50, unique=True)
+    name = models.CharField(max_length=255)
+    venue = models.CharField(max_length=255)
+    category = models.CharField(max_length=20, choices=CATEGORY_CHOICES)
+    date_time = models.DateTimeField()
+    ticket_price = models.DecimalField(max_digits=10, decimal_places=2)
+    seats_available = models.PositiveIntegerField()
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        ordering = ['date_time']
+
+    def __str__(self):
+        return f"{self.name} ({self.event_code})"
