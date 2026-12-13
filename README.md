@@ -196,12 +196,3 @@ This project was built collaboratively with **Claude (Anthropic)**. AI was used 
 
 All commits include `Co-authored-by: Claude <noreply@anthropic.com>` for transparency.
 
-## Screenshots
-
-*(Add screenshots of your running application here)*
-
-1. Event listing page with search
-2. Event detail with booking form
-3. My bookings page
-4. Login/Register pages
-5. Admin create event page
