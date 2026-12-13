@@ -1,8 +1,7 @@
 """URL patterns for authentication and events."""
 
 from django.urls import path
-from rest_framework_simplejwt.views import TokenObtainPairView
-
+from events.views_jwt import CustomTokenObtainPairView
 from . import views
 
 urlpatterns = [
@@ -12,12 +11,16 @@ urlpatterns = [
         views.register_view,
         name='register',
     ),
-    path(
-        'auth/login',
-        TokenObtainPairView.as_view(),
-        name='login',
-    ),
-
+	path(
+		'auth/login/', 
+		CustomTokenObtainPairView.as_view(), 
+		name='token_obtain_pair',
+	),
+	path(
+		'auth/login/refresh/', 
+		TokenRefreshView.as_view(), 
+		name='token_refresh'
+	),
     # Events — search must come before <int:event_id>
     path(
         'events/search',
