@@ -2,6 +2,11 @@
 
 A full-stack event ticket booking platform built with **Django REST Framework** and **React + Tailwind CSS**, developed using **Test-Driven Development (TDD)**.
 
+## 🌐 Live Demo
+
+- **Frontend:** [https://event-ticket-booking-system-zeta-six.vercel.app](https://event-ticket-booking-system-zeta-six.vercel.app)
+- **Backend API:** [https://event-ticket-booking-system-ccuz.onrender.com/api/](https://event-ticket-booking-system-ccuz.onrender.com/api/)
+
 ## Tech Stack
 
 | Layer | Technology |
@@ -11,6 +16,7 @@ A full-stack event ticket booking platform built with **Django REST Framework** 
 | Database | PostgreSQL 16 (via Docker) |
 | Auth | JWT (djangorestframework-simplejwt) |
 | Testing | pytest, pytest-django |
+| Deployment | Render (Backend), Vercel (Frontend) |
 
 ## Features
 
@@ -195,4 +201,3 @@ This project was built collaboratively with **Claude (Anthropic)**. AI was used 
 - **Claude** by Anthropic (via claude.ai)
 
 All commits include `Co-authored-by: Claude <noreply@anthropic.com>` for transparency.
-
