@@ -29,7 +29,7 @@ export default function EventDetail() {
     e.preventDefault()
     setBooking({ success: false, error: '' })
     try {
-      await bookTickets(id, { num_tickets: tickets })
+await bookTickets(id, { tickets: tickets })
       setBooking({ success: true, error: '' })
       // Refresh event data to update seat count
       const res = await getEvent(id)
